@@ -9,4 +9,4 @@ part: 2
 ---
 
 
-I chose NUS because of Desmond, but before I could work with him, he was plannning to leave. 
+<!-- I chose NUS because of Desmond, but before I could work with him, he was plannning to leave.  -->
